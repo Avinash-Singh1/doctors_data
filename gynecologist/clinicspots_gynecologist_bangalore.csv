@@ -1,0 +1,541 @@
+﻿Doctor Name,Mobile Number,Specialization,ClinicSpots API URL,Live Verification
+Dr. Jaya Bhat,,"Gynecologist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-jaya-bhat,Not checked
+Dr. Prakash Kini,9972899728,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-prakash-kini,Not checked
+Dr. Vijayalakshmi M,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-vijayalakshmi-m,Not checked
+Dr. Revathy Parthasarathy,67238844,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-revathy-parthasarathy,Not checked
+Dr. Shobha Venkat,,"Gynecologist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-shobha-venkat,Not checked
+Dr. Gayathri Kamath,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-gayathri-kamath,Not checked
+Dr. Bharati Kamoji,,"Gynecologist/Obstetrician, Gynecologist",https://live-api.clinicspots.com/api/site/doctor/dr-bharati-kamoji,Not checked
+Dr. Manisha Singh,,"Gynecologist, Infertility Specialist, Reproductive Health Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-manisha-singh,Not checked
+Dr. Prabha Ramakrishna,,"Gynecologist/Obstetrician, Gynecologist",https://live-api.clinicspots.com/api/site/doctor/dr-prabha-ramakrishna,Not checked
+Dr. T. Neelamma,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-t-neelamma,Not checked
+Dr. Muniyellappa C,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-muniyellappa-c,Not checked
+Dr. Vijayalaxmi,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-vijayalaxmi,Not checked
+Dr. Narayanan Raghavan,08022441314,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-narayanan-raghavan,Not checked
+Dr. Punitha Rangaraj,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-punitha-rangaraj,Not checked
+Dr. Vidyamani Boriah,,"Gynecologist, Infertility Specialist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn), IVF",https://live-api.clinicspots.com/api/site/doctor/dr-vidyamani-boriah,Not checked
+Dr. Jaya Ramdev,8023461981,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-jaya-ramdev,Not checked
+Dr. S.k Sharma,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sk-sharma,Not checked
+Dr. S Shenoy,,"Gynecologist, General Physician",https://live-api.clinicspots.com/api/site/doctor/dr-s-shenoy,Not checked
+Dr. Geetha Muralidhara,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-geetha-muralidhara,Not checked
+Dr. Shyamala,08025436140,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-shyamala,Not checked
+Dr. Sridevi V,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sridevi-v,Not checked
+Dr. Smitha S,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-smitha-s-2,Not checked
+Dr. Vidya Mohan,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-vidya-mohan,Not checked
+Dr. Vatsala Rani,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-vatsala-rani,Not checked
+Dr. Leelavathy R,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-leelavathy-r,Not checked
+Dr. Reeta Biliangady,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-reeta-biliangady,Not checked
+Dr. Asha.khatri,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-ashakhatri,Not checked
+Dr. Asha Iyer,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-asha-iyer,Not checked
+Dr. Indrani C.e.,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-indrani-ce,Not checked
+Dr. Shobha Rani,,"Gynecologist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-shobha-rani,Not checked
+Dr. Rajalakshmi Rao,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-rajalakshmi-rao,Not checked
+Dr. Ramani Pooraneson,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-ramani-pooraneson,Not checked
+Dr. Kamala Unnikrishnan,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/kamala-unnikrishnan,Not checked
+Dr. Veena Vidyasagar,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-veena-vidyasagar,Not checked
+Dr. Ratna Bulusu,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-ratna-bulusu,Not checked
+Dr. H Chandrika,7406059933,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-h-chandrika,Not checked
+Dr. Uma Prakash,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-uma-prakash,Not checked
+Dr. Sudhamathy Kannan,9972899728,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-sudhamathy-kannan,Not checked
+Dr. Rita Mhaskar,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-rita-mhaskar,Not checked
+Dr. Bs Rani,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-bs-rani,Not checked
+Dr. Sandhya Shanmugam,,"Gynecologist, General Physician",https://live-api.clinicspots.com/api/site/doctor/dr-sandhya-shanmugam,Not checked
+Dr. Kalyani,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-kalyani-2,Not checked
+Dr. P. Prabhavathy,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/p-prabhavathy,Not checked
+Dr. Parimala Devi,,"Ultrasonology, Gynecologist, Infertility Specialist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-parimala-devi,Not checked
+Dr. Radha Chamundeswar,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-radha-chamundeswar,Not checked
+Dr. Sheela Mane,8023562042,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sheela-mane,Not checked
+Dr. Nirmala Shivalingaiah,,"Gynecologist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-nirmala-shivalingaiah,Not checked
+Dr. Jaibharti Kr,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-jaibharti-kr,Not checked
+Dr. Vijaya Manohar,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-vijaya-manohar,Not checked
+Dr. Farida Akbar,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-farida-akbar,Not checked
+Dr. Suhasini Inamdar,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-suhasini-inamdar,Not checked
+Dr. Parveen Yousuff,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-parveen-yousuff,Not checked
+Dr. Revathi Parthasarathy,67238844,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-revathi-parthasarathy,Not checked
+Dr. Chitra Ramamurthy,+918069991043,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-chitra-ramamurthy,Not checked
+Dr. Shyamala Kamath,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-shyamala-kamath,Not checked
+Dr. Madhuri Patil,,"Gynecologist, Infertility Specialist, Reproductive Endocrinologist (Infertility)",https://live-api.clinicspots.com/api/site/doctor/dr-madhuri-patil-2,Not checked
+Dr. Mala Prakash,+918069991043,"Gynecologist, Infertility Specialist, Obstetrician, Obstetrics & Gynecology",https://live-api.clinicspots.com/api/site/doctor/dr-mala-prakash,Not checked
+Dr. Sita Rajan,8067366795,"Gynecologist, Obstetrician, IVF",https://live-api.clinicspots.com/api/site/doctor/dr-sita-rajan,Not checked
+Dr. Shyla Raghuram,9036025258,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-shyla-raghuram,Not checked
+Dr. Sheela B.s,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sheela-bs,Not checked
+Dr. Shashikala S,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-shashikala-s,Not checked
+Dr. Mukta Nadig,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-mukta-nadig,Not checked
+Dr. Sasikala A,,"Gynecologist, Infertility Specialist, Obstetrician, Gynecology & Obstetrics Ultrasonologist",https://live-api.clinicspots.com/api/site/doctor/dr-sasikala-a,Not checked
+Dr. Saraswathi Ramesh,7259039815,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-saraswathi-ramesh,Not checked
+Dr. Mala Sibal,,"Gynecologist, Maternal And Fetal Medicine Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-mala-sibal,Not checked
+Dr. Anjana Sridhar,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-anjana-sridhar,Not checked
+Dr. Bharathi Rajanna,07618772262,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-bharathi-rajanna,Not checked
+Dr. Anasuya Harish,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-anasuya-harish,Not checked
+Dr. Jayanthi Durganna,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-jayanthi-durganna,Not checked
+Dr. Padmini Muniyappa,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-padmini-muniyappa,Not checked
+Dr. Prabha Singan,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-prabha-singan,Not checked
+Dr. Mahalakshmi Talya,,"Laparoscopic Surgeon, Gynecologist, Infertility Specialist, Obstetrician, Psychiatrist, Plastic Surgeon, Urogynecologist, Consultant Physician, Reproductive Endocrinologist (Infertility), Clinical Embryologist",https://live-api.clinicspots.com/api/site/doctor/dr-mahalakshmi-talya,Not checked
+Dr. G Satish,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-g-satish,Not checked
+Dr. Shakila Shetty,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-shakila-shetty,Not checked
+Dr. Jalaja Reddy,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-jalaja-reddy,Not checked
+Dr. V Gangarani,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-v-gangarani,Not checked
+Dr. Manoranjini,,"Gynecologist, General Physician",https://live-api.clinicspots.com/api/site/doctor/dr-manoranjini,Not checked
+Dr. Shubhalatha Shetty,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-shubhalatha-shetty,Not checked
+Dr. Seema Shreedhar,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-seema-shreedhar,Not checked
+Dr. Jyothi Manohar,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-jyothi-manohar,Not checked
+Dr. Krishna Shaw,8067345000,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-krishna-shaw,Not checked
+Dr. Vijaya Chandrashekar,,"Gynecologist, General Physician",https://live-api.clinicspots.com/api/site/doctor/dr-vijaya-chandrashekar,Not checked
+Dr. Sudha Manjunath,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-sudha-manjunath,Not checked
+Dr. Jayashri S,8042489999,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-jayashri-s,Not checked
+Dr. (Mrs) Shankarnarayan,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-mrs-shankarnarayan,Not checked
+Dr. Venkatesh N,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-venkatesh-n-2,Not checked
+Dr. Revathi P,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-revathi-p,Not checked
+Dr. Veena Acharya,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/veena-acharya,Not checked
+Dr. V. Narayanaswamy,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-v-narayanaswamy,Not checked
+Dr. Deepak Rao,09880108844,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-deepak-rao,Not checked
+Dr. Padmasri R,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-padmasri-r,Not checked
+Dr. Vijaya Sherbet,9972899728,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-vijaya-sherbet,Not checked
+Dr. Kishore Kumtakar,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-kishore-kumtakar,Not checked
+Dr. Dakshayani T.n,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-dakshayani-tn,Not checked
+Dr. Praveena Shenoi,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-praveena-shenoi,Not checked
+Dr. Shobitha S,,"Gynecologist, Infertility Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-shobitha-s,Not checked
+Dr. Indu Madhusudhan,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-indu-madhusudhan,Not checked
+Dr. Brunda Channappa,9972899728,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-brunda-channappa,Not checked
+Dr. B. Jalajakshi,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-b-jalajakshi,Not checked
+Dr. Viqat Amjad,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-viqat-amjad,Not checked
+Dr. Vasanthi V,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-vasanthi-v,Not checked
+Dr. Shobha Gudi,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-shobha-gudi,Not checked
+Dr. Jyotsna Mathai,,"General Practitioner, Gynecologist",https://live-api.clinicspots.com/api/site/doctor/dr-jyotsna-mathai,Not checked
+Dr. Padmasini M.p.,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-padmasini-mp,Not checked
+Dr. Vasudha Shekhar,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-vasudha-shekhar,Not checked
+Dr. Sunita Lobo,,"Gynecologist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-sunita-lobo,Not checked
+Dr. Geetha,,"Gynecologist, Obstetrician, General Physician",https://live-api.clinicspots.com/api/site/doctor/dr-geetha,Not checked
+Dr. M. Gowri,8884557171,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-m-gowri,Not checked
+Dr. Arati Rao,,"Gynecologist, Infertility Specialist, Maternal And Fetal Medicine Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-arati-rao,Not checked
+Dr. Shobha,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-shobha,Not checked
+Dr. Preeti Gowda,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-preeti-gowda,Not checked
+Dr. Rudri Bai,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-rudri-bai,Not checked
+Dr. Asha Vijay,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-asha-vijay,Not checked
+Dr. Prathima Radhakrishnan,,"Gynecologist, Maternal And Fetal Medicine Specialist, Infertility Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-prathima-radhakrishnan,Not checked
+Dr. Devika Gunasheela,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-devika-gunasheela,Not checked
+Dr. Chandrika Anand,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-chandrika-anand,Not checked
+Dr. Lata Ravichander,,"Gynecologist, Gynecologic Oncologist",https://live-api.clinicspots.com/api/site/doctor/dr-lata-ravichander,Not checked
+Dr. Annamma Thomas,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-annamma-thomas,Not checked
+Dr. A.s. Shylaja,9972899728,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-as-shylaja,Not checked
+Dr. Babu Hangund,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-babu-hangund,Not checked
+Dr. Asha Hiremath,,"Gynecologist, Obstetrician, Social Obstetrics And Gynecologist",https://live-api.clinicspots.com/api/site/doctor/dr-asha-hiremath,Not checked
+Dr. Nirmala Bhat,08022441314,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-nirmala-bhat,Not checked
+Dr. Thriveni.d,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-thrivenid,Not checked
+Dr. Shobha V,08071031227,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-shobha-v,Not checked
+Dr. Laxmi Padmanabhan,8067366795,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-laxmi-padmanabhan,Not checked
+Dr. Girija J,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-girija-j,Not checked
+Dr. Gauhar Jahan,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-gauhar-jahan,Not checked
+Dr. Jayashree Raj,,"Gynecologist, Obstetrician, Gynecologic Oncologist",https://live-api.clinicspots.com/api/site/doctor/dr-jayashree-raj,Not checked
+Dr. Anu Sridhar,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-anu-sridhar,Not checked
+Dr. Latha Shankar,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-latha-shankar,Not checked
+Dr. P Rao,,"Gynecologist, Obstetrician, Gynecologic Oncologist, Laparoscopic Surgeon",https://live-api.clinicspots.com/api/site/doctor/dr-p-rao-7,Not checked
+Dr. Hemanandini Jayaraman,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-hemanandini-jayaraman,Not checked
+Dr. Lathashankar,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-lathashankar,Not checked
+Dr. Uzma Taher,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-uzma-taher,Not checked
+Dr. T. Lakshmi,9972899728,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-t-lakshmi,Not checked
+Dr. Kanakalakshmi Gopal,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-kanakalakshmi-gopal,Not checked
+Dr. Achi Ashok,8067927777,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-achi-ashok,Not checked
+Dr. Chethana M,,"Gynecologist, Infertility Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-chethana-m,Not checked
+Dr. Rathna Srinivasan,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-rathna-srinivasan,Not checked
+Dr. Shanthala S,,"Gynecologist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-shanthala-s,Not checked
+Dr. Sangeeta Gomes,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sangeeta-gomes,Not checked
+Dr. Nirmala B.m,,"Gynecologist, Infertility Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-nirmala-bm,Not checked
+Dr. Meenakshi Kamath,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-meenakshi-kamath,Not checked
+Dr. N. Mani,9972899728,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-n-mani,Not checked
+Dr. Leelashree,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-leelashree,Not checked
+Dr. Anupama Rohidekar,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-anupama-rohidekar,Not checked
+Dr. Anupama Sudhindra,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-anupama-sudhindra,Not checked
+Dr. Rashmi Choudhary,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-rashmi-choudhary,Not checked
+Dr. Padmasri V,67238844,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-padmasri-v,Not checked
+Dr. Leela Shree,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-leela-shree,Not checked
+Dr. Rekha Mahantesh,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-rekha-mahantesh,Not checked
+Dr. Asha Devi,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-asha-devi,Not checked
+Dr. B Kalpana,9980990057,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-b-kalpana,Not checked
+Dr. Chaya Patil,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-chaya-patil,Not checked
+Dr. Y. Rajyalakshmi,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-y-rajyalakshmi,Not checked
+Dr. Shashikala Hande,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-shashikala-hande,Not checked
+Dr. Anupama Ashok,,"Gynecologist, Infertility Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-anupama-ashok,Not checked
+Dr. Poornima Murthy,9972899728,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-poornima-murthy,Not checked
+Dr. Premlata,,"Gynecologist, Obstetrician, Laparoscopic Surgeon",https://live-api.clinicspots.com/api/site/doctor/dr-premlata,Not checked
+Dr. Archana Agarwal,,"Gynecologist, Infertility Specialist, Reproductive Endocrinologist (Infertility)",https://live-api.clinicspots.com/api/site/doctor/dr-archana-agarwal-3,Not checked
+Dr. Naga Urs,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-naga-urs,Not checked
+Dr. Shahina Anjum,18001025555,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-shahina-anjum,Not checked
+Dr. Dharani G,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-dharani-g,Not checked
+Dr. Arathy Gopal,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-arathy-gopal,Not checked
+Dr. Bharathi Balakrishna,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-bharathi-balakrishna,Not checked
+Dr. Swarnalatha .s,,"Gynecologist, Infertility Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-swarnalatha-s,Not checked
+Dr. Latha N,,"Gynecologist, Infertility Specialist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn), IVF",https://live-api.clinicspots.com/api/site/doctor/dr-latha-n,Not checked
+Dr. Basavaraj Devarashetty,,"Andrologist, Gynecologist, Infertility Specialist, Obstetrician, Reproductive Endocrinologist (Infertility)",https://live-api.clinicspots.com/api/site/doctor/dr-basavaraj-devarashetty,Not checked
+Dr. Jyothi Rajesh,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-jyothi-rajesh,Not checked
+Dr. Mamatha V,41144999,"Gynecologist, Infertility Specialist, Reproductive Endocrinologist (Infertility)",https://live-api.clinicspots.com/api/site/doctor/dr-mamatha-v,Not checked
+Dr. Chitralekha Dambekodi,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-chitralekha-dambekodi,Not checked
+Dr. Prabha Rudraiah,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-prabha-rudraiah,Not checked
+Dr. Gowri,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-gowri,Not checked
+Dr. Aneeta Talwar,18001025555,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-aneeta-talwar,Not checked
+Dr. Jaya Subrahmanyam,,"Gynecologist, Gynecology & Obstetrics Ultrasonologist",https://live-api.clinicspots.com/api/site/doctor/dr-jaya-subrahmanyam,Not checked
+Dr. Rani Bhat,+918069991043,"Gynecologic Oncologist, Gynecologist, Laparoscopic Surgeon",https://live-api.clinicspots.com/api/site/doctor/dr-rani-bhat-2,Not checked
+Dr. Savitha Shetty,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-savitha-shetty,Not checked
+Dr. Gopika Rajesh,,"Gynecologist, Infertility Specialist, Pediatrician, Gynaecological Endoscopist",https://live-api.clinicspots.com/api/site/doctor/dr-gopika-rajesh,Not checked
+Dr. Prema Nataraj,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-prema-nataraj,Not checked
+Dr. Srisailesh Vitthala,,"Gynecologist, Infertility Specialist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-srisailesh-vitthala,Not checked
+Dr. Thankam S,,"Gynecologist, Obstetrician, Ultrasonology",https://live-api.clinicspots.com/api/site/doctor/dr-thankam-s,Not checked
+Dr. Vani R,67238844,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-vani-r,Not checked
+Dr. Aparna Shintre,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-aparna-shintre,Not checked
+Dr. Nagarathna,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-nagarathna,Not checked
+Dr. Vijaykumar P.k,8105375555,"Gynecologist, Infertility Specialist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-vijaykumar-pk,Not checked
+Dr. Kanti Sahu,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-kanti-sahu,Not checked
+Dr. Pendekanti Malleswari,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-pendekanti-malleswari,Not checked
+Dr. Aparnaa Panda,,"Ultrasonology, Gynecologist, Infertility Specialist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-aparnaa-panda,Not checked
+Dr. Anitha B.r,9535711119,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-anitha-br,Not checked
+Dr. Harini Shetty,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-harini-shetty,Not checked
+Dr. Jayashree Murthy,,"Gynecologist, Obstetrician, Ultrasonology",https://live-api.clinicspots.com/api/site/doctor/dr-jayashree-murthy,Not checked
+Dr. Bharathi Ramesh,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-bharathi-ramesh,Not checked
+Dr. Neelima Padmanabhan,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-neelima-padmanabhan,Not checked
+Dr. Kavitha Easwaran,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-kavitha-easwaran,Not checked
+Dr. Rajanna P,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-rajanna-p,Not checked
+Dr. Jayashree Mane,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-jayashree-mane,Not checked
+Dr. Anuradha Sadashivamurthy,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-anuradha-sadashivamurthy,Not checked
+Dr. Manjula,,"Gynecologist, Obstetrician, Social Obstetrics And Gynecologist",https://live-api.clinicspots.com/api/site/doctor/dr-manjula,Not checked
+Dr. Manjula Patil,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-manjula-patil,Not checked
+Dr. Regina,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-regina,Not checked
+Dr. Geetha Reddy,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-geetha-reddy,Not checked
+Dr. Pramila Rodrigues,,"Obstetrician, Gynecologist",https://live-api.clinicspots.com/api/site/doctor/pramila-rodrigues,Not checked
+Dr. Shefali Tyagi,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-shefali-tyagi,Not checked
+Dr. N Lulla,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-n-lulla,Not checked
+Dr. Sujata Datta,,"Gynecologist, Obstetrician, Obstetrics & Gynecology",https://live-api.clinicspots.com/api/site/doctor/dr-sujata-datta,Not checked
+Dr. Aarthi Bharat,67238844,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-aarthi-bharat,Not checked
+Dr. Revathi Prasad,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-revathi-prasad,Not checked
+Dr. Bharghavi Reddy,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-bharghavi-reddy,Not checked
+Dr. Bm Mamatha,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-bm-mamatha,Not checked
+Dr. Uma Maheshwari,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-uma-maheshwari-2,Not checked
+Dr. Ramesh M,,"Gynecologist, General Surgeon, Laparoscopic Surgeon",https://live-api.clinicspots.com/api/site/doctor/dr-ramesh-m,Not checked
+Dr. Shafalika Hiremath,,"Gynecologist, Obstetrician, Laparoscopic Surgeon",https://live-api.clinicspots.com/api/site/doctor/dr-shafalika-hiremath,Not checked
+Dr. Usha M,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-usha-m,Not checked
+Dr. B Kirthi,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-b-kirthi,Not checked
+Dr. Anitha Pn,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-anitha-pn,Not checked
+Dr. Yeshoda K.n,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-yeshoda-kn,Not checked
+Dr. Sandhya Reddy,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sandhya-reddy,Not checked
+Dr. N.v Manjula,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-nv-manjula,Not checked
+Dr. Sapna,7026404142,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sapna,Not checked
+Dr. Sowbhagya B,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sowbhagya-b,Not checked
+Dr. Pavana Devraj,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-pavana-devraj,Not checked
+Dr. Srilekhaa Rajesh,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-srilekhaa-rajesh,Not checked
+Dr. Amrita Prabhu,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-amrita-prabhu,Not checked
+Dr. Chaitanya Indrani,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-chaitanya-indrani,Not checked
+Dr. Chetana V,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-chetana-v,Not checked
+Dr. Sujatha S Ganagi,,"General Physician, Gynecologist",https://live-api.clinicspots.com/api/site/doctor/dr-sujatha-ganagi,Not checked
+Dr. Shobha S,8105375555,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-shobha-s,Not checked
+Dr. Anita Balakrishna,,"Gynecologist, Reproductive Endocrinologist (Infertility), Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-anita-balakrishna,Not checked
+Dr. Chethana Rukmangada,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-chethana-rukmangada,Not checked
+Dr. Kasi Sellappan,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-kasi-sellappan,Not checked
+Dr. Bhavana Ashar,9972899728,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-bhavana-ashar,Not checked
+Dr. G Kasturi,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-g-kasturi,Not checked
+Dr. Rashmi Swaroop,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-rashmi-swaroop,Not checked
+Dr. Kavitha Kovi,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-kavitha-kovi,Not checked
+Dr. Homeira Nishat,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-homeira-nishat,Not checked
+Dr. Poornima Ramakrishna,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-poornima-ramakrishna,Not checked
+Dr. R Lakshmi,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-r-lakshmi,Not checked
+Dr. Arwa Zaveri),,"Gynecologist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-arwa-zaveri,Not checked
+Dr. Shilpa Apte,,"Gynecologist, Obstetrician, General Physician",https://live-api.clinicspots.com/api/site/doctor/dr-shilpa-apte,Not checked
+Dr. Punyavathi Nagaraj,9980244448,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-punyavathi-nagaraj,Not checked
+Dr. Suguna Reddy,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-suguna-reddy,Not checked
+Dr. Manjula Raghuveer,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-manjula-raghuveer,Not checked
+Dr. N Prasad,,"Gynecologist, Infertility Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-n-prasad,Not checked
+Dr. Prajual Hegde,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-prajual-hegde,Not checked
+Dr. Sunil Eshwar,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-sunil-eshwar,Not checked
+Dr. H.s. Shivakumar,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-hs-shivakumar,Not checked
+Dr. Roopa Sekhar,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-roopa-sekhar,Not checked
+Dr. N Yamuna,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-n-yamuna,Not checked
+Dr. Priya Kumar,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-priya-kumar,Not checked
+Dr. S Priya,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-s-priya,Not checked
+Dr. Beena Jeysingh,,"Gynecologist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-beena-jeysingh,Not checked
+Dr. H Pankaja,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-h-pankaja,Not checked
+Dr. Amrita Rao,,"Gynecologist, Infertility Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-amrita-rao,Not checked
+Dr. Roopa V,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-roopa-v,Not checked
+Dr. Shilpa Haresh,8042106470,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-shilpa-haresh,Not checked
+Dr. Anitha Rao,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-anitha-rao,Not checked
+Dr. M.v.r Sujatha,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-mvr-sujatha,Not checked
+Dr. Modhulika Bhattacharya,9972899728,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-modhulika-bhattacharya,Not checked
+Dr. Asha Reddy,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-asha-reddy,Not checked
+Dr. Anuradha Meda,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-anuradha-meda,Not checked
+Dr. Chitra Murthy,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-chitra-murthy,Not checked
+Dr. Rashmi Roogi,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-rashmi-roogi,Not checked
+Dr. Shilpa B,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-shilpa-b-2,Not checked
+Dr. Rupa R,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-rupa-r-2,Not checked
+Dr. Hemalatha G,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-hemalatha-g,Not checked
+Dr. Deepu Hebbar,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-deepu-hebbar,Not checked
+Dr. Aravinda Sathish,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-aravinda-sathish,Not checked
+Dr. Anitha C.n,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-anitha-cn,Not checked
+Dr. N.shobha,,"Gynecologist, Obstetrician, Gynecology & Obstetrics Ultrasonologist",https://live-api.clinicspots.com/api/site/doctor/dr-nshobha,Not checked
+Dr. Anita Shetty,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-anita-shetty,Not checked
+Dr. Swarna Prabha,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-swarna-prabha,Not checked
+Dr. Rathi Priya,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-rathi-priya,Not checked
+Dr. Madhu Vijayakumar,,"Gynecologist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-madhu-vijayakumar,Not checked
+Dr. Shashikala Ksheerasagar,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-shashikala-ksheerasagar,Not checked
+Dr. Licy Cherian,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-licy-cherian,Not checked
+Dr. Padma S,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-padma-s,Not checked
+Dr. Puja Rathi,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-puja-rathi,Not checked
+Dr. Sreeja V.r,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sreeja-vr,Not checked
+Dr. Ayesha Sharieff,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-ayesha-sharieff,Not checked
+Dr. S K Bharathi Reddy,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-s-k-bharathi-reddy,Not checked
+Dr. Sireesha Reddy,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-sireesha-reddy,Not checked
+Dr. Kusuma Vijay,,"Gynecologist, Infertility Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-kusuma-vijay,Not checked
+Dr. Chandrika Kulkarni,,"Gynecologist, Infertility Specialist, Obstetrician, Reproductive Endocrinologist (Infertility)",https://live-api.clinicspots.com/api/site/doctor/dr-chandrika-kulkarni,Not checked
+Dr. Lalita Kv,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-lalita-kv,Not checked
+Dr. Ambika V,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-ambika-v,Not checked
+Dr. Aruna Muralidhar,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-aruna-muralidhar,Not checked
+Dr. Veena Sagar,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-veena-sagar,Not checked
+Dr. Kanaka Santhosh,,"Gynecologist, Obstetrician, Gynecologic Oncologist",https://live-api.clinicspots.com/api/site/doctor/dr-kanaka-santhosh,Not checked
+Dr. Savita Kohli,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-savita-kohli,Not checked
+Dr. Smitha Surendran,07022288504,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-smitha-surendran,Not checked
+Dr. Madhusudhan Naidu,,"Gynecologist, Obstetrician, Urogynecologist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-madhusudhan-naidu,Not checked
+Dr. Meena Prashanth,,"Gynecologist, Infertility Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-meena-prashanth,Not checked
+Dr. Lalitha Alaparthi,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-lalitha-alaparthi,Not checked
+Dr. Sandhya Shivakumar,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-sandhya-shivakumar,Not checked
+Dr. Rekha T.p,18001025555,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-rekha-tp,Not checked
+Dr. Chaitra Narayan Nayak,+919483885932,"Gynecologist, Infertility Specialist, Reproductive Endocrinologist (Infertility), Gynecologist/Obstetrician, IVF",https://live-api.clinicspots.com/api/site/doctor/dr-chaitra-nayak,Not checked
+Dr. Poornima Gowda,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-poornima-gowda,Not checked
+Dr. Manjula Deepak,9972899728,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-manjula-deepak,Not checked
+Dr. Seema Sultana,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-seema-sultana,Not checked
+Dr. Sunitha B.,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sunitha-b,Not checked
+Dr. Shweta Gupta,8042060459,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-shweta-gupta-6,Not checked
+Dr. Ashwini P,,"Gynecologist, Infertility Specialist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-ashwini-p,Not checked
+Dr. Sangeetha. M.j,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-sangeetha-mj,Not checked
+Dr. Ashwini Gowdra,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-ashwini-gowdra,Not checked
+Dr. Ashwini Shashidhar,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-ashwini-shashidhar,Not checked
+Dr. K. Sushmita,9972899728,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-k-sushmita,Not checked
+Dr. Aruna Sahadev,+919945122323,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-aruna-sahadev,Not checked
+Dr. Sowmya K,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-sowmya-k,Not checked
+Dr. Bala R,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-bala-r,Not checked
+Dr. D.s. Kartik,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-ds-kartik,Not checked
+Dr. Aparna K,,"Gynecologist, Infertility Specialist, Obstetrician, Ultrasonology",https://live-api.clinicspots.com/api/site/doctor/dr-aparna-k,Not checked
+Dr. Sunitha Sreedhar,,"Gynecologist, Obstetrician, Obstetrics & Gynecology",https://live-api.clinicspots.com/api/site/doctor/dr-sunitha-sreedhar,Not checked
+Dr. Rekha Gogi,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-rekha-gogi,Not checked
+Dr. Haritha Rao,,"Gynecologist, Reproductive Endocrinologist (Infertility), IVF",https://live-api.clinicspots.com/api/site/doctor/dr-haritha-rao,Not checked
+Dr. Meeta Chawhan,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-meeta-chawhan,Not checked
+Dr. Chaitra Rangaswamy,,"Gynecologist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-chaitra-rangaswamy,Not checked
+Dr. Himanshu Singhal,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-himanshu-singhal,Not checked
+Dr. Harsha Reddy,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-harsha-reddy,Not checked
+Dr. Archana Pathak,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-archana-pathak,Not checked
+Dr. Manjunath S,,"Gynecologist, Infertility Specialist, Reproductive Health Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-manjunath-s,Not checked
+Dr. Tasmeem Shah,,"Gynecologist, Social Obstetrics And Gynecologist",https://live-api.clinicspots.com/api/site/doctor/dr-tasmeem-shah,Not checked
+Dr. Swetha,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-swetha-2,Not checked
+Dr. Ashok Devoor,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-ashok-devoor,Not checked
+Dr. Shalini Sanjay,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-shalini-sanjay,Not checked
+Dr. Sneha,9620388839,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sneha-3,Not checked
+Dr. Joshitha Naik,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-joshitha-naik,Not checked
+Dr. Rashmi Ks,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-rashmi-ks,Not checked
+Dr. Swapna Sape,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-swapna-sape,Not checked
+Dr. Chaitra K,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-chaitra-k,Not checked
+Dr. Shanthala Thuppanna,,"Gynecologist, Infertility Specialist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-shanthala-thuppanna,Not checked
+Dr. Sandya Rani,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sandya-rani,Not checked
+Dr. Tanuja H,9972899728,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-tanuja-h,Not checked
+Dr. Julie Thomas,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-julie-thomas,Not checked
+Dr. Nataraja,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-nataraja,Not checked
+Dr. Preeti Shetty,+918069991043,"Gynecologist, Obstetrician, Obstetrics & Gynecology",https://live-api.clinicspots.com/api/site/doctor/dr-preeti-shetty,Not checked
+Dr. Suguna V,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-suguna-v,Not checked
+Dr. Rashmi Vasanth,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-rashmi-vasanth,Not checked
+Dr. Geetha Shashidhar,28603789,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-geetha-shashidhar,Not checked
+Dr. Geeth Monnappa,,"Gynecologist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-geeth-monnappa,Not checked
+Dr. Asha Gowda,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-asha-gowda,Not checked
+Dr. Tara Devi,,"Gynecologist, Obstetrician, Obstetrics & Gynecology, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-tara-devi,Not checked
+Dr. Bhargavi V,,"Gynecologist, Infertility Specialist, IVF",https://live-api.clinicspots.com/api/site/doctor/dr-bhargavi-v-2,Not checked
+Dr. Gayathri Ravindra,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-gayathri-ravindra,Not checked
+Dr. Sasmitha K,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-sasmitha-k,Not checked
+Dr. Padmalatha,,"Gynecologist, Obstetrician, IVF",https://live-api.clinicspots.com/api/site/doctor/dr-padmalatha,Not checked
+Dr. Sabita Girish,,"Gynecologist, Infertility Specialist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn), Reproductive Endocrinologist (Infertility), Clinical Embryologist",https://live-api.clinicspots.com/api/site/doctor/dr-sabita-girish,Not checked
+Dr. Bhavani Stalin,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-bhavani-stalin,Not checked
+Dr. Mutyalatha Koppula,,"Gynecologist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-mutyalatha-koppula,Not checked
+Dr. Divya L,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-divya-l,Not checked
+Dr. Neha Gupta,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-neha-gupt-10,Not checked
+Dr. Shwetha Baratikkae,,"Gynecologist, Infertility Specialist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-shwetha-baratikkae,Not checked
+Dr. Jyothsna Reddy,08046801972,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-jyothsna-reddy,Not checked
+Dr. Vaishnavi V,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-vaishnavi-v-2,Not checked
+Dr. Aparna Jha,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-aparna-jha,Not checked
+Dr. Veena .h,,"Gynecologist, General Physician",https://live-api.clinicspots.com/api/site/doctor/dr-veena-h,Not checked
+Dr. Preeti Koralli,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-preeti-koralli,Not checked
+Dr. Prathiba Govindaiah,,"Gynecologist, Infertility Specialist, Obstetrician, Reproductive Endocrinologist (Infertility)",https://live-api.clinicspots.com/api/site/doctor/dr-prathiba-govindaiah,Not checked
+Dr. Gayathri N,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-gayathri-n,Not checked
+Dr. Poornima. M,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-poornima-m,Not checked
+Dr. Jyothi Patil,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-jyothi-patil,Not checked
+Dr. Yasmin Imdad,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon",https://live-api.clinicspots.com/api/site/doctor/dr-yasmin-imdad,Not checked
+Dr. Sheela Reddy,22240305,"Gynecologist, Infertility Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-sheela-reddy,Not checked
+Dr. Dhivya R,,"Gynecologist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-dhivya-r-2,Not checked
+Dr. Bhanu Bt,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-bhanu-bt,Not checked
+Dr. Rekha V,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-rekha-v-2,Not checked
+Dr. Roopa K,,"Gynecologist, Infertility Specialist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-roopa-k,Not checked
+Dr. Shilpa Ellur,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-shilpa-ellur,Not checked
+Dr. Shilpa Venkatesh,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-shilpa-venkatesh,Not checked
+Dr. Shruti Shetty,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/shruti-shetty,Not checked
+Dr. I Begaum,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-i-begaum,Not checked
+Dr. Chandana C.,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-chandana-c,Not checked
+Dr. Madhuri P,08049058888,"Gynecologist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-madhuri-p,Not checked
+Dr. Jyothi V,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-jyothi-v,Not checked
+Dr. Girija B,,"Gynecologist, Obstetrician, Unani Gynecologist & Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-girija-b,Not checked
+Dr. Suma R,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-suma-r,Not checked
+Dr. Sowmya Prakash,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sowmya-prakash,Not checked
+Dr. Bhawana Mishra,67238844,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-bhawana-mishra,Not checked
+Dr. Siri V,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-siri-v,Not checked
+Dr. Triveni P,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-triveni-p,Not checked
+Dr. Noor Ayain,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-noor-ayain,Not checked
+Dr. Ramya Gowda,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-ramya-gowda,Not checked
+Dr. Kavitha Reddy,07022288504,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-kavitha-reddy-2,Not checked
+Dr. Srividya. S,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-srividya-s-3,Not checked
+Dr. Lakshmi K,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-lakshmi-k,Not checked
+Dr. Priyadarshani,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-priyadarshani,Not checked
+Dr. Manjulatha Vr,7026404142,"Gynecologist, Obstetrics & Gynecology",https://live-api.clinicspots.com/api/site/doctor/dr-manjulatha-vr,Not checked
+Dr. Gomathi,8025610988,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-gomathi,Not checked
+Dr. Suguna Sunil,,"Gynecologist, Obstetrician, Maternal And Fetal Medicine Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-suguna-sunil,Not checked
+Dr. Sandhya Rani,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sandhya-rani,Not checked
+Dr. Vidya S,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-vidya-s,Not checked
+Dr. Nagashri N,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-nagashri-n,Not checked
+Dr. Sushma Rao,,"Gynecologist, Infertility Specialist, Obstetrician, Reproductive Health Specialist, Obstetrics And Gynecology Anatomical Pathologist, Gynecology & Obstetrics Ultrasonologist",https://live-api.clinicspots.com/api/site/doctor/dr-sushma-rao,Not checked
+Dr. Geeta Komar,8067366795,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-geeta-komar,Not checked
+Dr. Arveen Vohra,,"Gynecologist, Infertility Specialist, Reproductive Endocrinologist (Infertility)",https://live-api.clinicspots.com/api/site/doctor/dr-arveen-vohra,Not checked
+Dr. Renuka Naidu,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-renuka-naidu,Not checked
+Dr. Suchindra R,,"Gynecologist, Infertility Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-suchindra-r,Not checked
+Dr. Pooja Patil,8095306888,"Gynecologist/Obstetrician, Gynecologist",https://live-api.clinicspots.com/api/site/doctor/dr-pooja-patil-2,Not checked
+Dr. Latha. J,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-latha-j,Not checked
+Dr. Ashlesha Patil,+91 9606713840,"Homoeopath, Gynecologist",https://live-api.clinicspots.com/api/site/doctor/dr-ashlesha-patil-1,Not checked
+Dr. Shruthi K,9980244448,"Gynecologist, Obstetrician, Maternal And Fetal Medicine Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-shruthi-k-2,Not checked
+Dr. Shwetha Yadav,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-shwetha-yadav,Not checked
+Dr. Veena K R,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-veena-r-2,Not checked
+Dr. Mangala Gowri,,"Gynecologist, Infertility Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-mangala-gowri,Not checked
+Dr. J Merlin,,"Gynecologist, Reproductive Endocrinologist (Infertility)",https://live-api.clinicspots.com/api/site/doctor/dr-j-merlin,Not checked
+Dr. Anita David,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-anita-david,Not checked
+Dr. Sushma Shet,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sushma-shet,Not checked
+Dr. Vanitha R,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-vanitha-r,Not checked
+Dr. Anitha Manoj,,"Gynecologist, Obstetrician, Gynecology & Obstetrics Ultrasonologist",https://live-api.clinicspots.com/api/site/doctor/dr-anitha-manoj,Not checked
+Dr. Kshama Kamath,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-kshama-kamath,Not checked
+Dr. Nazima Parveen,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-nazima-parveen,Not checked
+Dr. Pooja Kundargi,,"Gynecologist, Obstetrician, Laparoscopic Surgeon",https://live-api.clinicspots.com/api/site/doctor/dr-pooja-kundargi,Not checked
+Dr. Kavitha M,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-kavitha-m-4,Not checked
+Dr. Nagaveni.r,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-nagavenir,Not checked
+Dr. D. Sushma,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-d-sushma,Not checked
+Dr. Priya R,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-priya-r,Not checked
+Dr. Mekhala Dwarkanath B.,,"Gynecologist, Infertility Specialist, Reproductive Endocrinologist (Infertility)",https://live-api.clinicspots.com/api/site/doctor/dr-mekhala-b,Not checked
+Dr. Shashikala Prakash,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-shashikala-prakash,Not checked
+Dr. Meghana Nyapathi,,"Gynecologist, Infertility Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-meghana-nyapathi,Not checked
+Dr. Reeth Sahana,,"Gynecologist, Obstetrician, Maternal And Fetal Medicine Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-reeth-sahana,Not checked
+Dr. Archana Ramesh,67238844,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-archana-ramesh,Not checked
+Dr. B Krupa,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-b-krupa,Not checked
+Dr. Vimala Ch,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-vimala-ch,Not checked
+Dr. Rohini Mp,,"Gynecologist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-rohini-mp,Not checked
+Dr. Payal Mahapatra,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-payal-mahapatra,Not checked
+Dr. Siri Reddy,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-siri-reddy,Not checked
+Dr. K Yadav,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-k-yadav-2,Not checked
+Dr. Divyasree,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-divyasree,Not checked
+Dr. Abhilasha Narayan,,"Gynecologist, Obstetrician, Gynecologic Oncologist",https://live-api.clinicspots.com/api/site/doctor/dr-abhilasha-narayan,Not checked
+Dr. Pradeepa,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-pradeepa-2,Not checked
+Dr. Akhila Anand,,"Gynecologist, Infertility Specialist, Obstetrician, Laparoscopic Surgeon",https://live-api.clinicspots.com/api/site/doctor/dr-akhila-anand,Not checked
+Dr. Vinutha Prashanth,9986588668,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-vinutha-prashanth,Not checked
+Dr. Arockia Fernando,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-arockia-fernando,Not checked
+Dr. Ritu Choudhary,,"Gynecologist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-ritu-choudhary,Not checked
+Dr. Laxmi Devi,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-laxmi-devi,Not checked
+Dr. Namratha S,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-namratha-s,Not checked
+Dr. Surabhi D,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-surabhi-d,Not checked
+Dr. R Suchitra,,"Gynecologist, Gynecologic Oncologist",https://live-api.clinicspots.com/api/site/doctor/dr-r-suchitra,Not checked
+Dr. Sahana P,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-sahana-p,Not checked
+Dr. S Anusha,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-s-anusha,Not checked
+Dr. Saba Fathima,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-saba-fathima,Not checked
+Dr. Sowmya Pavan,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sowmya-pavan,Not checked
+Dr. Reshu Saraogi,18001025555,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-reshu-saraogi,Not checked
+Dr. Nishita Rao,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-nishita-rao,Not checked
+Dr. A Prem,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-a-prem,Not checked
+Dr. Anuradha Lokare,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-anuradha-lokare,Not checked
+Dr. Sunita Sharma,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sunita-sharma,Not checked
+Dr. Phani Madhuri,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-phani-madhuri,Not checked
+Dr. Veena Devi,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-veena-devi,Not checked
+Dr. Pallavi Dhanapal,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-pallavi-dhanapal,Not checked
+Dr. Radha N,08047107346,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-radha-n,Not checked
+Dr. Teena Bannihatti,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-teena-bannihatti,Not checked
+Dr. Nida Shaheen,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-nida-shaheen,Not checked
+Dr. Vanita Vaishnav,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-vanita-vaishnav,Not checked
+Dr. Mamatha.b.reddy,9535711119,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-mamathabreddy,Not checked
+Dr. Srividya,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-srividya,Not checked
+Dr. Sudha,09900035200,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sudha-2,Not checked
+Dr. Harshita Ramamurthy,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-harshita-ramamurthy,Not checked
+Dr. Lakshmi P,,"Gynecologist, Obstetrician, Obstetrics & Gynecology",https://live-api.clinicspots.com/api/site/doctor/dr-lakshmi-p,Not checked
+Dr. Teji Dawane,18001025555,"Gynecologist, Infertility Specialist, Obstetrician, Gynecologist/Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-teji-dawane,Not checked
+Dr. Geetha S,8792005001,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-geetha-s,Not checked
+Dr. Deepthi Shashidhar,,"Gynecologist, Urogynecologist",https://live-api.clinicspots.com/api/site/doctor/dr-deepthi-shashidhar,Not checked
+Dr. Shilpa T,,"Gynecologist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-shilpa-t,Not checked
+Dr. Namrata Nagendra,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-namrata-nagendra,Not checked
+Dr. Chaitra N,,"Gynecologist, Obstetrician, Neurointerventional Surgery",https://live-api.clinicspots.com/api/site/doctor/dr-chaitra-n,Not checked
+Dr. Sukanya K,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sukanya-k,Not checked
+Dr. Daksha Bakre,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-daksha-bakre,Not checked
+Dr. Reethu Varadarajan,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-reethu-varadarajan,Not checked
+Dr. Kavitha Aithal,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-kavitha-aithal,Not checked
+Dr. Shilpa Kava,,"Gynecologist, Obstetrician, Obstetrics & Gynecology",https://live-api.clinicspots.com/api/site/doctor/dr-shilpa-kava,Not checked
+Dr. Raman Shobana,,"Gynecologist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-raman-shobana,Not checked
+Dr. Srividhya,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-srividhya,Not checked
+Dr. Swetha.m.p.,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-swethamp,Not checked
+Dr. Apoorva Pallam Reddy,,"Gynecologist, Infertility Specialist, Reproductive Endocrinologist (Infertility), Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-apoorva-reddy,Not checked
+Dr. G Srividya Reddy,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-g-srividya-reddy,Not checked
+Dr. Rajeshwari V,,"Gynecologist, Infertility Specialist, Obstetrician, Reproductive Endocrinologist (Infertility)",https://live-api.clinicspots.com/api/site/doctor/dr-rajeshwari-v,Not checked
+Dr. Deepa Nambiar,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-deepa-nambiar,Not checked
+Dr. Madhuri Sumanth,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-madhuri-sumanth,Not checked
+Dr. Sudha Krishnamurthy,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sudha-krishnamurthy,Not checked
+Dr. Vyshnavi A Rao,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-vyshnavi-rao,Not checked
+Dr. Shilpa Gupta  K S,,"Gynecologist/Obstetrician, Gynecologist",https://live-api.clinicspots.com/api/site/doctor/dr-shilpa-gupta--k-s,Not checked
+Dr. Madhavi Reddy,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-madhavi-reddy-2,Not checked
+Dr. Deepika Alva,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-deepika-alva,Not checked
+Dr. Vanaja,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-vanaja-2,Not checked
+Dr. Vani Ayyasamy,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-vani-ayyasamy,Not checked
+Dr. Aruna V,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-aruna-v,Not checked
+Dr. Rituparna Sarkar,,"Gynecologist, Infertility Specialist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-rituparna-sarkar,Not checked
+Dr. Geetha Nagarjuna,67238844,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-geetha-nagarjuna,Not checked
+Dr. Hira Mardi,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-hira-mardi,Not checked
+Dr. Chaya S.m,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-chaya-sm,Not checked
+Dr. Mamatha Harish,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-mamatha-harish,Not checked
+Dr. Nivedita,,"Gynecologist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-nivedita,Not checked
+Dr. Pavithra K,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-pavithra-k,Not checked
+Dr. Saritha.r,09900035200,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-sarithar,Not checked
+Dr. Smitha A.p.,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-smitha-ap,Not checked
+Dr. Arunima Halder,,"Gynecologist, Infertility Specialist, Obstetrician, Reproductive Endocrinologist (Infertility)",https://live-api.clinicspots.com/api/site/doctor/dr-arunima-halder,Not checked
+Dr. Anitha Shettikeri,,"Gynecologist, Obstetrician, Maternal And Fetal Medicine Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-anitha-shettikeri,Not checked
+Dr. Samyuktha,,"Obstetrician, Gynecologist",https://live-api.clinicspots.com/api/site/doctor/dr-samyuktha,Not checked
+Dr. Aishwarya Mathikatti,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-aishwarya-mathikatti,Not checked
+Dr. Manjushree. G,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-manjushree-g,Not checked
+Dr. Sharmila Nagendran,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sharmila-nagendran,Not checked
+Dr. Kumudini Devi,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-kumudini-devi,Not checked
+Dr. Harshini.v,,"Gynecologist, Infertility Specialist, Obstetrician, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-harshiniv,Not checked
+Dr. Humerunisa,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-humerunisa,Not checked
+Dr. Deepthi Bawa,,"Gynecologist, Infertility Specialist, IVF",https://live-api.clinicspots.com/api/site/doctor/dr-deepthi-bawa,Not checked
+Dr. Geetika Neha,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-geetika-neha,Not checked
+Dr. Anuprabha Karthik,,"Gynecologist, Reproductive Health Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-anuprabha-karthik,Not checked
+Dr. Shailaja V,,"Gynecologist, Obstetrician, Maternal And Fetal Medicine Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-shailaja-v,Not checked
+Dr. Shaheena Anwar,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-shaheena-anwar,Not checked
+Dr. Tejeswini K,,"Gynecologist, General Physician",https://live-api.clinicspots.com/api/site/doctor/dr-tejeswini-k,Not checked
+Dr. Sridevi,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sridevi,Not checked
+Dr. Devi R,,"Gynecologist, Infertility Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-devi-r,Not checked
+Dr. V Reddy,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-v-reddy-5,Not checked
+Dr. Roopashree. D,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-roopashree-d,Not checked
+Dr. Roopa Mruthyunjaya,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-roopa-mruthyunjaya,Not checked
+Dr. Sushma Nadagouda,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sushma-nadagouda,Not checked
+Dr. Pranavi Nagendla,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-pranavi-nagendla,Not checked
+Dr. Manjula Thunti,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-manjula-thunti,Not checked
+Dr. Swetha M,,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-swetha-m-2,Not checked
+Dr. Parveen Nadkar,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-parveen-nadkar,Not checked
+Dr. Chandra Mouli,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-chandra-mouli-2,Not checked
+Dr. Jakka Sai Manasa Reddy,9154972359,"Gynecologist/Obstetrician, Gynecologist",https://live-api.clinicspots.com/api/site/doctor/dr-jakka-sai-manasa-reddy,Not checked
+Dr. Raajam R,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-raajam-r,Not checked
+Dr. Swetha V,18002008288,"Gynecologist, Infertility Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-swetha-v,Not checked
+Dr. Sneha Rajiv,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-sneha-rajiv,Not checked
+Dr. Kirtan Krishna,,"Gynecologist, Maternal And Fetal Medicine Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-kirtan-krishna,Not checked
+Dr. Deepshika Jha,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-deepshika-jha,Not checked
+Dr. Shruthi Rathod,08023437544,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-shruthi-rathod,Not checked
+Dr. Manju B,9972899728,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-manju-b,Not checked
+Dr. Shijina C,,"Gynecologist, Ayurveda, Alternative Medicine",https://live-api.clinicspots.com/api/site/doctor/dr-shijina-c,Not checked
+Dr. Mriduladevi A,,"Gynecologist, Obstetrician, Maternal And Fetal Medicine Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-mriduladevi-a,Not checked
+Dr. Shubhanjali Sen,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-shubhanjali-sen,Not checked
+Dr. Tanvi Desai,,Gynecologist,https://live-api.clinicspots.com/api/site/doctor/dr-tanvi-desai,Not checked
+Dr. Lopamudra Pradhan,8067650700,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-lopamudra-pradhan,Not checked
+Dr. Komal Unadkat,,"Gynecologist, Infertility Specialist, Obstetrician, Reproductive Endocrinologist (Infertility)",https://live-api.clinicspots.com/api/site/doctor/dr-komal-unadkat,Not checked
+Dr. Supriya Seshadri,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-supriya-seshadri,Not checked
+Dr. Soumya S,9611157788,"Gynecologist, Infertility Specialist, Laparoscopic Surgeon (Obs & Gyn)",https://live-api.clinicspots.com/api/site/doctor/dr-soumya-s,Not checked
+Dr. Nethra S,,"Gynecologist, Obstetrician, Reproductive Medicine And Infertility",https://live-api.clinicspots.com/api/site/doctor/dr-nethra-s,Not checked
+Dr. Saboora Bivi,,"Gynecologist, Obstetrician, General Physician",https://live-api.clinicspots.com/api/site/doctor/dr-saboora-bivi,Not checked
+Dr. D Sowmya,,"Gynecologist, Infertility Specialist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-d-sowmya,Not checked
+Dr. Abhilasha Kumar,,"Gynecologist, Obstetrician",https://live-api.clinicspots.com/api/site/doctor/dr-abhilasha-kumar,Not checked

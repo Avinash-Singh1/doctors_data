@@ -1,0 +1,16 @@
+# Python virtual environment and cache
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary / checkpoint files
+*.tmp
+
+# Environment variables / secrets
+.env
+.env.*
+
+# OS / editor metadata
+.DS_Store
+Thumbs.db

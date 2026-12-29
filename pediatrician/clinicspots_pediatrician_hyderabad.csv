@@ -1,0 +1,385 @@
+﻿Doctor Name,Mobile Number,Specialization,ClinicSpots API URL,Live Verification
+Dr. P. Chiranjeevi Raju,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/p-raju,Not checked
+Dr. K. Devender Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-k-reddy-2,Not checked
+Dr. Niranjan Pabbathi,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-niranjan-pabbathi,Not checked
+Dr. Indra Sekhar Rao,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-indra-rao-2,Not checked
+Dr. G. Lohi Das,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-g-das,Not checked
+Dr. P.hanumantha Rao,,"Pediatrician, Rehab & Physical Medicine Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-phanumantha-rao,Not checked
+Dr. Appa Rao,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-appa-rao,Not checked
+Dr. Madhusudhan Rao,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/madhusudhan-rao,Not checked
+Dr. P N Swamy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-p-swamy,Not checked
+Dr. A.vijaya Kumar,04027619726,"Pediatrician, General Physician",https://live-api.clinicspots.com/api/site/doctor/dr-avijaya-kumar,Not checked
+Dr. Chandra Mouli,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-chandra-mouli,Not checked
+Dr. Mohd Yousufuddin Hasan,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-mohd-hasan-2,Not checked
+Dr. K V Ashok,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-k-v-ashok,Not checked
+Dr. Narayana Goud B,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-narayana-b,Not checked
+Dr. P. Madan Mohan Rao,,"Pediatric Surgeon, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/dr-p-rao-16,Not checked
+Dr. T Bajrang Singh,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-t-bajrang-singh,Not checked
+Dr. S.venkateshwar Rao,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-svenkateshwar-rao,Not checked
+Dr. M. Raghava Chary,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-m-chary,Not checked
+Dr. Gautam Saxena,,"Pediatrician, Dermatologist, General Physician",https://live-api.clinicspots.com/api/site/doctor/dr-gautam-saxena,Not checked
+Dr. Kishor Chand,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-kishor-chand,Not checked
+Dr. C. Suresh Kumar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-c-kumar-5,Not checked
+Dr. Karra Ramesh Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-karra-reddy,Not checked
+Dr. K Anoop Kumar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-k-kumar-23,Not checked
+Dr. Sudheer Kumar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/sudheer-kumar,Not checked
+Dr. Dundigalla Chandraiah,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dundigalla-chandraiah,Not checked
+Dr. Ilyaz Ahmed,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-ilyaz-ahmed,Not checked
+Dr. D.ramesh,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-dramesh,Not checked
+Dr. Kondra Kesaiah,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-kondra-kesaiah,Not checked
+Dr. B Sugunakar Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-b-reddy-28,Not checked
+Dr. M. Nayaz Ahmed,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/m-ahmed-2,Not checked
+Dr. S Murthy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/s-murthy,Not checked
+Dr. B. Muralidhar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-b-muralidhar,Not checked
+Dr. Surendranath,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-surendranath,Not checked
+Dr. S Raghu Ram,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-s-ram-2,Not checked
+Dr. Koteswara D,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/koteswara-d,Not checked
+Dr. K. Venkatapathi Raju,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-k-raju-2,Not checked
+Dr. U. Narayan Reddy,,"Pediatrician, Allergist/Immunologist",https://live-api.clinicspots.com/api/site/doctor/dr-u-reddy,Not checked
+Dr. B Narender Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-b-reddy-27,Not checked
+Dr. Ramesh Kancharla,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/ramesh-kancharla,Not checked
+Dr. U. Narayan Reddy,,"Allergist/Immunologist, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/u-reddy,Not checked
+Dr. Ch Ramesh,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-ch-ramesh,Not checked
+Dr. Samiya Razvi,,"Pediatrician, Pulmonologist",https://live-api.clinicspots.com/api/site/doctor/samiya-razvi,Not checked
+Dr. Arif Ahmed,,"Pediatrician, Allergist/Immunologist",https://live-api.clinicspots.com/api/site/doctor/dr-arif-ahmed-2,Not checked
+Dr. M.n.murthy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-mnmurthy,Not checked
+Dr. Sanjay Chary,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-sanjay-chary,Not checked
+Dr. Dhanraj,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dhanraj,Not checked
+Dr. Prasad Vsv,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-prasad-vsv,Not checked
+Dr. Nirmala,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-nirmala-2,Not checked
+Dr. Md. Rafi Pasha,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-md-pasha,Not checked
+Dr. M. A. Wahab Ansari,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-m-a-ansari,Not checked
+Dr. J Vijay Shekher,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-j-shekher-2,Not checked
+Dr. Sailesh Mathur,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-sailesh-mathur,Not checked
+Dr. P.v. Srinivasa Rao,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-pv-rao,Not checked
+Dr. C.h. Prabhakar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-ch-prabhakar,Not checked
+Dr. P Suresh Kumar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-p-kumar-21,Not checked
+Dr. B.prabhakar Reddy,27016600,"Pediatrician, General Physician",https://live-api.clinicspots.com/api/site/doctor/dr-bprabhakar-reddy,Not checked
+Dr. Ravikanti Surender,,"Pediatrician, General Physician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-ravikanti-surender,Not checked
+Dr. Khalid S R Khan,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-khalid-khan,Not checked
+Dr. Koteswar Rao,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-koteswar-rao,Not checked
+Dr. V.m Purnachandra Rao,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/vm-purnachandra-rao,Not checked
+Dr. Uday Kumar Sahu,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-uday-sahu,Not checked
+Dr. Ansar Ahmed,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-ansar-ahmed,Not checked
+Dr. M.rama Subbaiah,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-mrama-subbaiah,Not checked
+Dr. M.chandra Sekhar,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-mchandra-sekhar,Not checked
+Dr. Suresh Kumar Surapaneni,,"Paediatric Intensivist, Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-suresh-surapaneni,Not checked
+Dr. Mallikarjun,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-mallikarjun,Not checked
+Dr. Kavitha Chintala,,"Pediatric Cardiologist, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/dr-kavitha-chintala,Not checked
+Dr. Kalyani Srinivas,08099900222,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-kalyani-srinivas,Not checked
+Dr. Srinivas Murki,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-srinivas-murki,Not checked
+Dr. Kolla Venkata Subbarao,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-kolla-subbarao,Not checked
+Dr. N S Suresh,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-n-suresh-3,Not checked
+Dr. Vishnuvardhan Reddy M,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-vishnuvardhan-m,Not checked
+Dr. Aparna Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-aparna-reddy,Not checked
+Dr. S. Pratap Rao,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-s-rao-14,Not checked
+Dr. Preetham Kumar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/preetham-kumar,Not checked
+Dr. Sharmila K,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-sharmila-k,Not checked
+Dr. Bhavani Kalavalapalli,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-bhavani-kalavalapalli,Not checked
+Dr. Ramesh Srinivasan,,"Pediatric Gastroenterologist, Pediatrician, Hepatologist",https://live-api.clinicspots.com/api/site/doctor/dr-ramesh-srinivasan,Not checked
+Dr. Prem Kumar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-prem-kumar-5,Not checked
+Dr. P.v. Ratnakar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-pv-ratnakar,Not checked
+Dr. T Usha Rani,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-t-rani,Not checked
+Dr. Anjul Dayal,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-anjul-dayal,Not checked
+Dr. Srinivas Subudhi,9160016230,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-srinivas-subudhi,Not checked
+Dr. Surya Narayana Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-surya-reddy,Not checked
+Dr. Srinivas Ravuri,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-srinivas-ravuri,Not checked
+Dr. Sridar Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-sridar-reddy,Not checked
+Dr. Leenatha Reddy J,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-leenatha-j,Not checked
+Dr. Y. Vasudeva Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-y-reddy-9,Not checked
+Dr. A Venkateshwer Rao,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-a-rao-5,Not checked
+Dr. Narahari.b,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-naraharib,Not checked
+Dr. Durga Padmaja,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-durga-padmaja,Not checked
+Dr. Madhuri Manney,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-madhuri-manney,Not checked
+Dr. Satish Ghanta,9121000101,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-satish-ghanta,Not checked
+Dr. G.v.ramana,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-gvramana,Not checked
+Dr. P.avinash,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-pavinash,Not checked
+Dr. Baswaraj Tandur,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/baswaraj-tandur,Not checked
+Dr. Lakshmi K Vedaprakash,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-lakshmi-vedaprakash,Not checked
+Dr. G.pramod,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/gpramod,Not checked
+Dr. Ravi Shankar K,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/ravi-k,Not checked
+Dr. Shalini Mehrotra,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-shalini-mehrotra,Not checked
+Dr. B. Shilpa,,"Pediatrician, General Physician",https://live-api.clinicspots.com/api/site/doctor/dr-b-shilpa,Not checked
+Dr. Manish Gour,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-manish-gour,Not checked
+Dr. Ch.s.r. Vara Prasad,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-chsr-prasad,Not checked
+Dr. U.venkaiah,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/uvenkaiah,Not checked
+Dr. Akram Ali,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-akram-ali,Not checked
+Dr. S.neelakanta Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-sneelakanta-reddy,Not checked
+Dr. P Suchitra,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-p-suchitra,Not checked
+Dr. C Anupama,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-c-anupama,Not checked
+Dr. Ravinder Reddy Parige,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-ravinder-parige,Not checked
+Dr. Prashanth Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-prashanth-reddy-2,Not checked
+Dr. M.b.prasad,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-mbprasad,Not checked
+Dr. B. Ramakanth Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-b-reddy-14,Not checked
+Dr. Parinitha Gutha,,"Hematologist, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/dr-parinitha-gutha,Not checked
+Dr. Md. Shabeer Ahmed,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-md-ahmed,Not checked
+Dr. B. SATISH Kumar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-b-kumar-8,Not checked
+Dr. Nagesh S,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-nagesh-s-3,Not checked
+Dr. V Sateesh,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-v-sateesh,Not checked
+Dr. Md. Rafi,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-md-rafi,Not checked
+Dr. Yahya Aslam,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-yahya-aslam,Not checked
+Dr. Margana Narendra,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-margana-narendra,Not checked
+Dr. Noorullah,,"Gynecologist, Diabetologist, Pediatrician, General Physician",https://live-api.clinicspots.com/api/site/doctor/dr-noorullah,Not checked
+Dr. Arshad Khan,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-arshad-khan-5,Not checked
+Dr. Y. Rao,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-y-rao,Not checked
+Dr. Sunil Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-sunil-reddy,Not checked
+Dr. Radha Krishnan,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/radha-krishnan,Not checked
+Dr. Poshanna Guddeti,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/poshanna-guddeti,Not checked
+Dr. Md. Khalil Khan,,"Emergency & Critical Care, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/dr-md-khan-6,Not checked
+Dr. Hari Gopinath,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-hari-gopinath,Not checked
+Dr. Sachin Yalagudri,914042444222,"Cardiologist, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/dr-sachin-yalagudri,Not checked
+Dr. Sreekantha Babu,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/sreekantha-babu,Not checked
+Dr. Faisal B Nahdi,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-faisal-nahdi,Not checked
+Dr. Ravi Babu Komalla,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-ravi-komalla-3,Not checked
+Dr. Mohammed Abdul Kadeer Jeelani,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-mohammed-jeelani-2,Not checked
+Dr. Madhavi Rs,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-madhavi-rs,Not checked
+Dr. Shripad Kumar Sutrawe,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-shripad-sutrawe,Not checked
+Dr. V. Ajay Mohan,,"Paediatric Intensivist, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/dr-v-mohan-2,Not checked
+Dr. B. Anil Kumar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-b-kumar-6,Not checked
+Dr. Md. Khalil Khan,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-md-khan-3,Not checked
+Dr. Hima Bindu Avatapalle,,"Pediatrician, Pediatric Endocrinologist",https://live-api.clinicspots.com/api/site/doctor/dr-hima-avatapalle,Not checked
+Dr. R. C. Reddy. K,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-r-c-reddy-k,Not checked
+Dr. B.nandita,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-bnandita,Not checked
+Dr. Markandayulu V,08099900222,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-markandayulu-v,Not checked
+Dr. Zahidul Kareem,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-zahidul-kareem,Not checked
+Dr. B Swamy,914024202345,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-b-swamy,Not checked
+Dr. Rajesh Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-rajesh-reddy,Not checked
+Dr. Dinesh Bhutta,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-dinesh-bhutta,Not checked
+Dr. Sunil Manohar Vidap,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-sunil-vidap,Not checked
+Dr. Vamshikrishna Kondle,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-vamshikrishna-kondle,Not checked
+Dr. Vamsidhar Kedar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-vamsidhar-kedar,Not checked
+Dr. P. Mohan Krishna,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-p-krishna-3,Not checked
+Dr. Mallikarjun Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-mallikarjun-reddy-2,Not checked
+Dr. Madhavi Borra,,"Paediatric Intensivist, Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-madhavi-borra,Not checked
+Dr. M Veera Seshasaina Reddy,9246353939,"Homoeopath, Sexologist, Pediatrician, Gynecologist, Dermatologist",https://live-api.clinicspots.com/api/site/doctor/dr-m-veera-seshasaina-reddy,Not checked
+Dr. N. S Krishna Prasad,04049699999,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-n-s-prasad,Not checked
+Dr. Patil Prashant Prakashrao,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-patil-prakashrao,Not checked
+Dr. Naveen Reddy C,918886611108,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-naveen-c-2,Not checked
+Dr. Fatima W Nadeem,,"Pediatrician, Psychiatrist",https://live-api.clinicspots.com/api/site/doctor/fatima-nadeem,Not checked
+Dr. Sunil Manohar Vidap,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-sunil-vidap-2,Not checked
+Dr. Durga Prasad K K,,"Paediatric Intensivist, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/dr-durga-k-2,Not checked
+Dr. Prashanth Patil,,"Pediatric Cardiologist, Pediatrician, Cardiologist",https://live-api.clinicspots.com/api/site/doctor/dr-prashanth-patil,Not checked
+Dr. N Ravinder Reddy,,"Pediatrician, Dietitian/Nutritionist",https://live-api.clinicspots.com/api/site/doctor/dr-n-reddy-4,Not checked
+Dr. Altaf Naseem,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-altaf-naseem,Not checked
+Dr. D.giridhar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dgiridhar,Not checked
+Dr. Nizar Lalani,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-nizar-lalani,Not checked
+Dr. Vijay Vardhan Rao,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-vijay-rao,Not checked
+Dr. D.a. Raju,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-da-raju,Not checked
+Dr. T Srikanth,08099900222,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-t-srikanth,Not checked
+Dr. Hemanth Parakh,,"Pediatrician, Pediatric Surgeon",https://live-api.clinicspots.com/api/site/doctor/dr-hemanth-parakh,Not checked
+Dr. A Satish Kumar Reddy,,"General Practitioner, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/dr-a-satish-reddy,Not checked
+Dr. Ankush Singh,04066992345,"Pediatric Neurologist, Pediatrician, Neurologist",https://live-api.clinicspots.com/api/site/doctor/dr-ankush-singh,Not checked
+Dr. G Dhanalakshmi,,"Pediatrician, Nephrologist/Renal Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-g-dhanalakshmi,Not checked
+Dr. D. Srikanth Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-d-reddy-3,Not checked
+Dr. Kamalakar,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/kamalakar,Not checked
+Dr. Raghunath,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-raghunath-2,Not checked
+Dr. Sasidharan,,"Pediatrician, Pediatric Surgeon",https://live-api.clinicspots.com/api/site/doctor/sasidharan,Not checked
+Dr. J V K Kishore,,"Paediatric Intensivist, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/dr-j-v-k-kishore,Not checked
+Dr. Saritha Kothapally,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/saritha-kothapally,Not checked
+Dr. Pratima Verma,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-pratima-verma,Not checked
+Dr. Prashant Kumar Singh,,"General Practitioner, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/dr-prashant-singh-4,Not checked
+Dr. N Sirisha,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-n-sirisha-2,Not checked
+Dr. Prashant Singh,,"General Practitioner, Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-prashant-singh-3,Not checked
+Dr. Sravanthi J,,"Pediatrician, Pediatric Immunologist And Allergist, Growth And Development - Community Pediatrician, Neonatologist, Pediatric Infectious Disease Physician",https://live-api.clinicspots.com/api/site/doctor/dr-sravanthi-j,Not checked
+Dr. Srinivasulu Kuruva,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-srinivasulu-kuruva,Not checked
+Dr. Bhadra,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-bhadra,Not checked
+Dr. Mukesh Kumar Khetan,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-mukesh-khetan,Not checked
+Dr. Ayub Shaikh,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-ayub-shaikh,Not checked
+Dr. Vivek V Bhaganagare,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-vivek-bhaganagare,Not checked
+Dr. Indu Priya,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/indu-priya,Not checked
+Dr. M.ramesh,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-mramesh,Not checked
+Dr. Sandeep Jain,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-sandeep-jain-5,Not checked
+Dr. P.k.rajeev,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-pkrajeev,Not checked
+Dr. Srinivas Jakka,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/srinivas-jakka,Not checked
+Dr. Mohammed Ayub Ali,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-mohammed-ali-6,Not checked
+Dr. Faheemuddin Roushan,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-faheemuddin-roushan,Not checked
+Dr. Vamshikrishna Sirpa,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-vamshikrishna-sirpa,Not checked
+Dr. B. Siva Ganesh,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-b-ganesh,Not checked
+Dr. S.nasreen Banu,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-snasreen-banu,Not checked
+Dr. Anil Kumar.p,,"Pediatrician, Neonatologist, Pediatric Surgeon",https://live-api.clinicspots.com/api/site/doctor/dr-anil-kumarp,Not checked
+Dr. Fazeelath Ali Khan,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-fazeelath-khan,Not checked
+Dr. Anupam Baban Rao Bahe,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-anupam-bahe,Not checked
+Dr. G. Haritha Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-g-reddy-3,Not checked
+Dr. Taheer Shaik,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-taheer-shaik,Not checked
+Dr. Sha Mohammed Ehteshamuddin,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-sha-ehteshamuddin-2,Not checked
+Dr. G Bala Kishore,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-g-kishore,Not checked
+Dr. Srikrishna Rsv,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-srikrishna-rsv,Not checked
+Dr. Ramcharan Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/ramcharan-reddy,Not checked
+Dr. M Sudha,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-m-sudha-3,Not checked
+Dr. Kona Rajsekhar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/kona-rajsekhar,Not checked
+Dr. Paritosh Anand,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-paritosh-anand,Not checked
+Dr. Sudarsan Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-sudarsan-reddy,Not checked
+Dr. Dhanunjay Ch,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-dhanunjay-ch,Not checked
+Dr. Michelle Solomon,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-michelle-solomon,Not checked
+Dr. Jyothsna,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-jyothsna-2,Not checked
+Dr. K. Shruti,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-k-shruti,Not checked
+Dr. Satish Andani,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/satish-andani,Not checked
+Dr. Madhavi,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-madhavi-3,Not checked
+Dr. Jagadeesh Manthena,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-jagadeesh-manthena,Not checked
+Dr. J Raghavendra Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-j-reddy-2,Not checked
+Dr. Pradeep K,,"Pediatrician, Pediatric Emergency Medicine Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-pradeep-k-2,Not checked
+Dr. K. Gopinath,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-k-gopinath,Not checked
+Dr. Dilnaaz Farooqui,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-dilnaaz-farooqui,Not checked
+Dr. Avash Pani,,"Paediatric Intensivist, Pediatrician, Critical Care Medicine",https://live-api.clinicspots.com/api/site/doctor/dr-avash-pani,Not checked
+Dr. Swathy Talishetty,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-swathy-talishetty,Not checked
+Dr. K. Pavan Kumar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-k-kumar-28,Not checked
+Dr. S.v.s Sreedhar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-svs-sreedhar,Not checked
+Dr. Pankaj,27016600,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-pankaj,Not checked
+Dr. Prashant Utage,,"Pediatric Neurologist, Pediatrician, Neurologist",https://live-api.clinicspots.com/api/site/doctor/dr-prashant-utage,Not checked
+Dr. Malava Ranjeet,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-malava-ranjeet,Not checked
+Dr. G Naveen V Reddy,,"Paediatric Intensivist, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/dr-g-naveen-reddy,Not checked
+Dr. Rajesh Khanna P,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-rajesh-khanna-p,Not checked
+Dr. Badar Shaik,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-badar-shaik,Not checked
+Dr. Manchala Hrishikesh Giri Prasad,,"Pediatrician, Psychiatrist",https://live-api.clinicspots.com/api/site/doctor/dr-manchala-prasad-2,Not checked
+Dr. Mohd.sarfaraz Nawaz,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-mohdsarfaraz-nawaz,Not checked
+Dr. T. Murali Krishna,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-t-krishna,Not checked
+Dr. Siddartha Reddy,,"Neurologist, Pediatric Neurologist, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/dr-siddartha-reddy,Not checked
+Dr. Sahitya Koneru,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/sahitya-koneru,Not checked
+Dr. Janardhana Reddy V,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-janardhana-v,Not checked
+Dr. Anand Subhash Wani,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-anand-wani,Not checked
+Dr. K Lalatendu Kumar,,"Pediatric Surgeon, Pediatrician, Urologist",https://live-api.clinicspots.com/api/site/doctor/dr-k-kumar-42,Not checked
+Dr. Rajesh Khanna P,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-rajesh-p-3,Not checked
+Dr. Swetha Raavi,,"Pediatrician, Neonatal Surgeon, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-swetha-raavi,Not checked
+Dr. Sridhar Yerram,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-sridhar-yerram,Not checked
+Dr. Venkat Lokadas,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-venkat-lokadas,Not checked
+Dr. Manohar Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-manohar-reddy,Not checked
+Dr. Shwetha Priyadarshini,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-shwetha-priyadarshini,Not checked
+Dr. T.v.krishna Kumar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-tvkrishna-kumar,Not checked
+Dr. P. Kirthini,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-p-kirthini,Not checked
+Dr. S. Balaji Venkata Rama,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-s-rama,Not checked
+Dr. Deepthi,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-deepthi-4,Not checked
+Dr. Kalindi Shah,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-kalindi-shah,Not checked
+Dr. V Jaypal,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-v-jaypal,Not checked
+Dr. T Sunitha Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-t-reddy-6,Not checked
+Dr. Srinivas Kalyan Rao,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-srinivas-rao-2,Not checked
+Dr. Malin Begum,,"Pediatrician, General Physician",https://live-api.clinicspots.com/api/site/doctor/dr-malin-begum,Not checked
+Dr. R. Nagarjuna,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-r-nagarjuna,Not checked
+Dr. Vatsavi Aparna,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-vatsavi-aparna,Not checked
+Dr. Bhargavi Arun,,"Pediatric Nutrition And Metabolic Disease Specialist, Pediatrician, Pediatric Development And Behavioral Medicine Specialist",https://live-api.clinicspots.com/api/site/doctor/dr-bhargavi-arun,Not checked
+Dr. Sunitha Mantri,04023307350,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-sunitha-mantri,Not checked
+Dr. K.srilatha Reddy,,"Paediatric Intensivist, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/dr-ksrilatha-reddy,Not checked
+Dr. Ahmed Khan,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-ahmed-khan-2,Not checked
+Dr. Sunil Kumar T,04023159666,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-sunil-t-2,Not checked
+Dr. Syed Tippu Sultan,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-syed-tippu-sultan,Not checked
+Dr. P. Srinivas Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-p-reddy-2,Not checked
+Dr. Neelima Pakanati,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-neelima-pakanati,Not checked
+Dr. Shivacharan G,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-shivacharan-g,Not checked
+Dr. Preeti Sharma,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-preeti-sharma-3,Not checked
+Dr. Satyanarayana Bhamidipati,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-satyanarayana-bhamidipati,Not checked
+Dr. S. Naveen Kumar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-s-kumar-20,Not checked
+Dr. Sunil Pawar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-sunil-pawar-2,Not checked
+Dr. Kedarnath Vallapureddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-kedarnath-vallapureddy,Not checked
+Dr. Shujaath M,,"Hepatologist, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/dr-shujaath-m,Not checked
+Dr. M Rajesh Goud,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/m-goud,Not checked
+Dr. Salini Devireddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-salini-devireddy,Not checked
+Dr. Subhash Chakravarthy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/subhash-chakravarthy,Not checked
+Dr. Kiran Kumar G,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-kiran-g,Not checked
+Dr. Sudha Veeragoni,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-sudha-veeragoni,Not checked
+Dr. Md Ghousuddin,918886611108,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-md-ghousuddin,Not checked
+Dr. Nagendra Kamtalwar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-nagendra-kamtalwar,Not checked
+Dr. Anupama Nair,,"Pediatric Cardiologist, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/dr-anupama-nair,Not checked
+Dr. C. Chandra Mohan,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-c-mohan,Not checked
+Dr. Lagisetti Sunitha,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-lagisetti-sunitha,Not checked
+Dr. Vinay Vamdev Kulkarni,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-vinay-kulkarni,Not checked
+Dr. Ashwin Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-ashwin-reddy,Not checked
+Dr. Syed Akram Ali,,"Growth And Development - Community Pediatrician, Pediatrician, Pediatric Infectious Disease Physician",https://live-api.clinicspots.com/api/site/doctor/dr-syed-ali-4,Not checked
+Dr. Sirisha Kusuma B,,"Pediatrician, Pediatric Endocrinologist",https://live-api.clinicspots.com/api/site/doctor/dr-sirisha-b,Not checked
+Dr. Sandya. P,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-sandya-p,Not checked
+Dr. R. Chaitanya Jyothi,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-r-jyothi,Not checked
+Dr. Rashwan Mohammed,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-rashwan-mohammed,Not checked
+Dr. K.pradeep Kumar,,"Pediatrician, General Physician",https://live-api.clinicspots.com/api/site/doctor/dr-kpradeep-kumar,Not checked
+Dr. Mohammed Azam,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-mohammed-azam-2,Not checked
+Dr. Nanu Som,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-nanu-som,Not checked
+Dr. Shravani,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-shravani-2,Not checked
+Dr. Uday Kiran,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-uday-kiran,Not checked
+Dr. Mubasheer,,"Pediatrician, General Physician",https://live-api.clinicspots.com/api/site/doctor/mubasheer,Not checked
+Dr. Aparna C,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-aparna-c,Not checked
+Dr. Srikanth Kona,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-srikanth-kona,Not checked
+Dr. Razia Adam Kadwa,,"Pediatric Neurologist, Pediatrician, Neurologist",https://live-api.clinicspots.com/api/site/doctor/dr-razia-kadwa,Not checked
+Dr. Navitha,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-navitha-2,Not checked
+Dr. Spurthi Reddy Chitta,,"Allergist/Immunologist, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/dr-spurthi-chitta,Not checked
+Dr. Archana Reddy Kamtalwar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-archana-kamtalwar,Not checked
+Dr. Swetha Koneru,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-swetha-koneru,Not checked
+Dr. Viraraghavan V R,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-viraraghavan-r,Not checked
+Dr. B Rakesh Kumar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-b-kumar-11,Not checked
+Dr. Sai Prasad,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-sai-prasad,Not checked
+Dr. T. Raghunath Reddy,,"Pediatric Urologist, Pediatric Dentist, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/dr-t-reddy-12,Not checked
+Dr. S Bhavani Divya,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-s-divya,Not checked
+Dr. Bharathi,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-bharathi-3,Not checked
+Dr. Srinivas Babu,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-srinivas-babu,Not checked
+Dr. Ansar M Hussain,04023307350,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-ansar-hussain,Not checked
+Dr. Md.arif Ahmed,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-mdarif-ahmed,Not checked
+Dr. Amarnath Kulkarni,,"Pediatrician, Pediatric Endocrinologist, Endocrinologist",https://live-api.clinicspots.com/api/site/doctor/dr-amarnath-kulkarni,Not checked
+Dr. Mohd Safiuddin Hasan,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-mohd-hasan,Not checked
+Dr. Namitha N.deshmukh,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-namitha-ndeshmukh,Not checked
+Dr. B Ashwin Kumar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-b-kumar-9,Not checked
+Dr. Suryaprakash Hedda,,"Pediatrician, Perinatologist",https://live-api.clinicspots.com/api/site/doctor/suryaprakash-hedda,Not checked
+Dr. Sumathi John,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-sumathi-john,Not checked
+Dr. Sunil Mohan,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-sunil-mohan,Not checked
+Dr. Vamsee Reddy Tirupari,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-vamsee-tirupari,Not checked
+Dr. Aravinda Lochani T,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-aravinda-t,Not checked
+Dr. K.saritha Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-ksaritha-reddy,Not checked
+Dr. Ramesh Babu,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-ramesh-babu,Not checked
+Dr. Thakur Shashidhar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-thakur-shashidhar,Not checked
+Dr. Ch. Sindhuja,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/ch-sindhuja,Not checked
+Dr. Naveen Chettupalli,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/naveen-chettupalli,Not checked
+Dr. Sandeep Swamy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-sandeep-swamy,Not checked
+Dr. N. Sachin,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-n-sachin,Not checked
+Dr. Adiseshamma .t,27016600,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-adiseshamma-t,Not checked
+Dr. Srinivas Midivelly,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-srinivas-midivelly,Not checked
+Dr. Amar Sundar Varma,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-amar-varma,Not checked
+Dr. Rayankula Vivek,,"Pediatrician, General Physician",https://live-api.clinicspots.com/api/site/doctor/dr-rayankula-vivek,Not checked
+Dr. C M Prasanna Srinivas,,"Paediatric Intensivist, Pediatric Nutrition And Metabolic Disease Specialist, Pediatrician, Growth And Development - Community Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-c-m-srinivas,Not checked
+Dr. Siraj Afroz,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-siraj-afroz,Not checked
+Dr. Ramya Nadipineni,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-ramya-nadipineni,Not checked
+Dr. Rahul Reddy C,,"Endocrinologist, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/dr-rahul-c,Not checked
+Dr. Rahul Mansing Kadam,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-rahul-kadam,Not checked
+Dr. Ganta Rami Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-ganta-reddy,Not checked
+Dr. Omkar Chiluka,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/omkar-chiluka,Not checked
+Dr. Shruti Mishra,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-shruti-mishra,Not checked
+Dr. Imaduddin,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-imaduddin,Not checked
+Dr. Bhavya Kandra,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-bhavya-kandra,Not checked
+Dr. Babu Medehal,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-babu-medehal,Not checked
+Dr. Aravind Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-aravind-reddy,Not checked
+Dr. B. Raju,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-b-raju-2,Not checked
+Dr. Ankush Kommawar,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/ankush-kommawar,Not checked
+Dr. Girish. R Tayshete,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-girish-tayshete,Not checked
+Dr. Moulika M,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-moulika-m,Not checked
+Dr. Swarup Kumar P,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-swarup-p,Not checked
+Dr. Ravi Kumar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-ravi-kumar-4,Not checked
+Dr. P V Swathi Ramani,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-p-v-ramani,Not checked
+Dr. Sana Smriti,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-sana-smriti,Not checked
+Dr. Shashidhar Kumar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-shashidhar-kumar,Not checked
+Dr. Thejaswini Peddakotla,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-thejaswini-peddakotla,Not checked
+Dr. L.suman,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-lsuman,Not checked
+Dr. Harish Rachuri,,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-harish-rachuri,Not checked
+Dr. A. Satyanarayana Murthy,,"Pediatric Neurologist, Pediatrician, Neurologist",https://live-api.clinicspots.com/api/site/doctor/dr-a-murthy,Not checked
+Dr. Nalini Punuru,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-nalini-punuru,Not checked
+Dr. Nikhil Nag,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/nikhil-nag,Not checked
+Dr. K S Prathyusha,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-k-prathyusha,Not checked
+Dr. Kishore Baske,,"Endocrinologist, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/dr-kishore-baske,Not checked
+Dr. Ravinder Goud J,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-ravinder-j,Not checked
+Dr. R Vinay Kumar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-r-kumar-15,Not checked
+Dr. Ravi Reddy.b,04049699999,"Pediatrician, Neonatologist",https://live-api.clinicspots.com/api/site/doctor/dr-ravi-reddyb,Not checked
+Dr. A Ramadevi,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-a-ramadevi,Not checked
+Dr. Suresh Waghmode,,"Pediatrician, Pediatric Surgeon",https://live-api.clinicspots.com/api/site/doctor/dr-suresh-waghmode,Not checked
+Dr. Mastan Vally Shaik,,"Paediatrics, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/dr-mastan-shaik,Not checked
+Dr. Lavanya.m,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-lavanyam,Not checked
+Dr. Bidisha Sarkar,+918374492530,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-bidisha-sarkar,Not checked
+Dr. Laxmi Prasanna I,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-laxmi-i,Not checked
+Dr. Srikanth Darisetty,,"Paediatric Intensivist, Pediatrician",https://live-api.clinicspots.com/api/site/doctor/dr-srikanth-darisetty,Not checked
+Dr. Lolam Venkatesh,,"Pediatrician, Pediatric Surgeon",https://live-api.clinicspots.com/api/site/doctor/dr-lolam-venkatesh,Not checked
+Dr. B. Sonika,04066992345,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-b-sonika,Not checked
+Dr. Bommisetty R Nagarjuna,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-bommisetty-nagarjuna,Not checked
+Dr. K. Harish Reddy,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-k-reddy-17,Not checked
+Dr. Purushotham Raju,08096369999,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/purushotham-raju,Not checked
+Dr. Naveen Narmula,,"Pediatrician, Homoeopath, General Physician",https://live-api.clinicspots.com/api/site/doctor/dr-naveen-narmula,Not checked
+Dr. G Srinivas,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-g-srinivas,Not checked
+Dr. Srikakuka Srikanth,,"Radiologist, Pediatrician, Pediatric Nutritionist",https://live-api.clinicspots.com/api/site/doctor/dr-srikakuka-srikanth,Not checked
+Dr. Karne Sandeep Kumar,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-karne-kumar,Not checked
+Dr. Jayati Jhala,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/jayati-jhala,Not checked
+Dr. Ravi Gajula,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-ravi-gajula,Not checked
+Dr. Madhavi Lata,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-madhavi-lata,Not checked
+Dr. Pavani Mutupuru,+918309135146,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-pavani-mutupuru,Not checked
+Dr. Suresh Kumar Choudary,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/dr-suresh-choudary,Not checked
+Dr. Hema Sri,,Pediatrician,https://live-api.clinicspots.com/api/site/doctor/hema-sri,Not checked
